@@ -1,12 +1,12 @@
-# Paused: GitHub Actions is blocked on this account (billing lock).
-# Once billing is resolved, re-enable the schedule/push triggers below and
-# switch the README stats images to raw.githubusercontent.com/17Yerdna/17Yerdna/output/*.svg
 name: Profile assets
 
 on:
+  schedule:
+    - cron: "0 6 * * *"
   workflow_dispatch:
-  # schedule:
-  #   - cron: "0 6 * * *"
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-assets.yml"]
 
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&${{ env.CARD_STYLE }}
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&locale=es&${{ env.CARD_STYLE }}
           path: dist/stats.svg
           token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
 
@@ -30,7 +30,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=dockerfile&exclude_repo=${{ github.repository_owner }}&${{ env.CARD_STYLE }}
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=dockerfile&exclude_repo=${{ github.repository_owner }}&locale=es&${{ env.CARD_STYLE }}
           path: dist/top-langs.svg
           token: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
 
