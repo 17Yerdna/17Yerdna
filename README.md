@@ -1,13 +1,19 @@
 <div align="center">
 
-# Andrey Mestanza
+<!-- Header Wave Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=210&section=header&text=Andrey%20Mestanza&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Ingenier%C3%ADa%20de%20Sistemas%20%7C%20Backend%20%C2%B7%20Web%20%C2%B7%20M%C3%B3vil&descSize=16&descAlignY=60&descColor=c9d1d9&animation=fadeIn" alt="Andrey Mestanza Header" />
 
-**Ingeniería de Sistemas & Computer Science** · **Backend · Web · Móvil**
+<!-- Typing Subtitle -->
+<a href="https://github.com/17Yerdna">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Backend+%26+Full-Stack+Development;Java+%C2%B7+Kotlin+%C2%B7+TypeScript+%C2%B7+Swift;UPeU+%26+AGTU+%E2%80%94+Lima%2C+Per%C3%BA" alt="Typing SVG" />
+</a>
 
-Lima, Perú
+<br/>
 
+<!-- Contact & Profile Views -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrey-fidel-mestanza-bazan)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreymestanzabazan@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=17Yerdna&label=VISITAS&color=1f6feb&style=for-the-badge)
 
 </div>
 
@@ -15,60 +21,50 @@ Lima, Perú
 
 ### Sobre mí
 
-Estudiante de **Ingeniería de Sistemas** en la Universidad Peruana Unión (UPeU) y **Bachelor in Computer Science** en American Global Tech University (AGTU). Enfocado en el desarrollo de software **backend**, **aplicaciones web** y **móviles**, trabajando con APIs REST, persistencia relacional, contenedores y flujos colaborativos bajo SCRUM.
+Estudiante de **Ingeniería de Sistemas** en la Universidad Peruana Unión (UPeU) y **Bachelor in Computer Science** en American Global Tech University (AGTU). Enfocado en el diseño y desarrollo de software **backend**, **aplicaciones web** y **móviles**, trabajando con APIs REST, bases de datos relacionales, contenedores y metodologías ágiles.
 
 ---
 
 ### Stack Tecnológico
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <strong>Lenguajes</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    </td>
-    <td valign="top" width="50%">
-      <strong>Frameworks y Plataformas</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Compose_Multiplatform-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Compose Multiplatform" />
-      <img src="https://img.shields.io/badge/SwiftUI-0052CC?style=for-the-badge&logo=swift&logoColor=white" alt="SwiftUI" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <strong>Bases de Datos</strong><br/><br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/SQLite_%2F_SQLDelight-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite / SQLDelight" />
-    </td>
-    <td valign="top" width="50%">
-      <strong>Herramientas y Metodologías</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-      <img src="https://img.shields.io/badge/SCRUM-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="SCRUM" />
-      <img src="https://img.shields.io/badge/UML_%2F_C4-4A5568?style=for-the-badge" alt="UML / C4" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=java,kotlin,swift,ts,js,html,css,spring,react,nextjs,tailwind,nodejs,postgres,mysql,sqlite,git,github,docker&perline=9" alt="Tech Stack Icons" />
+</a>
+
+<br/><br/>
+
+![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-161B22?style=flat-square&logo=jetpackcompose&logoColor=4285F4)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-161B22?style=flat-square&logo=swift&logoColor=F05138)
+![SQLDelight](https://img.shields.io/badge/SQLDelight-161B22?style=flat-square&logo=sqlite&logoColor=58A6FF)
+![SCRUM](https://img.shields.io/badge/SCRUM-161B22?style=flat-square&logo=jira&logoColor=2684FF)
+![UML & C4](https://img.shields.io/badge/UML_%2F_Modelo_C4-161B22?style=flat-square)
+
+</div>
 
 ---
 
-### Actividad en GitHub
+### Estadísticas y Actividad
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=17Yerdna&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=17Yerdna&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+<img src="https://github-profile-trophy.vercel.app/?username=17Yerdna&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
+
+<br/><br/>
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=17Yerdna&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=17Yerdna&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=17Yerdna&theme=tokyonight&hide_border=true&background=0D1117&stroke=1F6FEB&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=17Yerdna&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true" alt="Contribution Graph" />
 
 </div>
+
+<!-- Footer Wave Banner -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=110&section=footer" alt="Footer" />
