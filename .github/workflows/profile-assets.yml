@@ -1,11 +1,12 @@
+# Paused: GitHub Actions is blocked on this account (billing lock).
+# Once billing is resolved, re-enable the schedule/push triggers below and
+# switch the README stats images to raw.githubusercontent.com/17Yerdna/17Yerdna/output/*.svg
 name: Profile assets
 
 on:
-  schedule:
-    - cron: "0 6 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
+  # schedule:
+  #   - cron: "0 6 * * *"
 
 permissions:
   contents: write
