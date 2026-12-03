@@ -123,18 +123,14 @@ data class Developer(
 
 <div align="center">
 
-<img height="170" src="https://raw.githubusercontent.com/17Yerdna/17Yerdna/output/stats.svg" alt="GitHub Stats" />
-<img height="170" src="https://raw.githubusercontent.com/17Yerdna/17Yerdna/output/top-langs.svg" alt="Lenguajes más usados" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=17Yerdna&show_icons=true&include_all_commits=true&rank_icon=github&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=17Yerdna&layout=compact&langs_count=8&hide=dockerfile&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Lenguajes más usados" />
 
 <img src="https://streak-stats.demolab.com/?user=17Yerdna&theme=tokyonight&hide_border=true&background=0D1117&stroke=1F6FEB&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&locale=es" alt="Racha de contribuciones" />
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/17Yerdna/17Yerdna/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/17Yerdna/17Yerdna/output/snake-light.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/17Yerdna/17Yerdna/output/snake-dark.svg" alt="Serpiente de contribuciones" />
-</picture>
+<img width="100%" src="https://ghchart.rshah.org/1F6FEB/17Yerdna" alt="Gráfico de contribuciones" />
 
 </div>
 
