@@ -20,40 +20,20 @@
 
 ## Sobre mí
 
-<table>
-<tr>
-<td width="45%" valign="top">
-
-Estudiante de **Ingeniería de Sistemas** en la Universidad Peruana Unión y de **Computer Science** en American Global Tech University.
-
-Me enfoco en construir software de punta a punta: **APIs REST** con Spring Boot, interfaces web con **React / Next.js** y apps móviles con **Compose Multiplatform** y **SwiftUI**, sobre bases de datos relacionales y contenedores Docker.
+Estudiante de **Ingeniería de Sistemas** en la Universidad Peruana Unión (UPeU) y de **Computer Science** en American Global Tech University (AGTU). Me enfoco en construir software de punta a punta: **APIs REST** con Spring Boot, interfaces web con **React / Next.js** y aplicaciones móviles con **Compose Multiplatform** y **SwiftUI**, sobre bases de datos relacionales y contenedores Docker.
 
 Trabajo en equipo bajo **SCRUM**, con experiencia como Product Owner, líder de proyecto y desarrollador, documentando arquitectura con **UML** y el **Modelo C4**.
-
-</td>
-<td width="55%" valign="top">
 
 ```kotlin
 data class Developer(
     val name = "Andrey Mestanza",
     val location = "Lima, Perú",
-    val education = listOf(
-        "Ing. de Sistemas - UPeU",
-        "B.Sc. Computer Science - AGTU"
-    ),
-    val focus = listOf(
-        "Backend", "Web", "Mobile"
-    ),
-    val learning = listOf(
-        "Microservicios", "Apache Kafka"
-    ),
+    val education = listOf("Ing. de Sistemas - UPeU", "B.Sc. Computer Science - AGTU"),
+    val focus = listOf("Backend", "Web", "Mobile"),
+    val learning = listOf("Microservicios", "Apache Kafka"),
     val openTo = "Prácticas"
 )
 ```
-
-</td>
-</tr>
-</table>
 
 ## Áreas de enfoque
 
@@ -123,8 +103,10 @@ data class Developer(
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=17Yerdna&show_icons=true&include_all_commits=true&rank_icon=github&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=17Yerdna&layout=compact&langs_count=8&hide=dockerfile&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Lenguajes más usados" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=17Yerdna&show_icons=true&include_all_commits=true&rank_icon=github&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs?username=17Yerdna&layout=compact&langs_count=8&hide=dockerfile&locale=es&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Lenguajes más usados" />
+
+<br/>
 
 <img src="https://streak-stats.demolab.com/?user=17Yerdna&theme=tokyonight&hide_border=true&background=0D1117&stroke=1F6FEB&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&locale=es" alt="Racha de contribuciones" />
 
