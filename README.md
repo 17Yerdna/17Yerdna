@@ -22,7 +22,7 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
 Estudiante de **Ingeniería de Sistemas** en la Universidad Peruana Unión y de **Computer Science** en American Global Tech University.
 
@@ -31,23 +31,23 @@ Me enfoco en construir software de punta a punta: **APIs REST** con Spring Boot,
 Trabajo en equipo bajo **SCRUM**, con experiencia como Product Owner, líder de proyecto y desarrollador, documentando arquitectura con **UML** y el **Modelo C4**.
 
 </td>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
 ```kotlin
 data class Developer(
-    val name: String = "Andrey Mestanza",
-    val location: String = "Lima, Perú",
-    val education: List<String> = listOf(
+    val name = "Andrey Mestanza",
+    val location = "Lima, Perú",
+    val education = listOf(
         "Ing. de Sistemas - UPeU",
         "B.Sc. Computer Science - AGTU"
     ),
-    val focus: List<String> = listOf(
+    val focus = listOf(
         "Backend", "Web", "Mobile"
     ),
-    val learning: List<String> = listOf(
+    val learning = listOf(
         "Microservicios", "Apache Kafka"
     ),
-    val openTo: String = "Prácticas"
+    val openTo = "Prácticas"
 )
 ```
 
