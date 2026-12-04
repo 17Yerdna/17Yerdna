@@ -1,13 +1,9 @@
-# Profile assets generator
+# Paused until GitHub account billing lock is resolved.
+# Run manually from Actions -> Profile assets -> Run workflow once unlocked.
 name: Profile assets
 
 on:
-  schedule:
-    - cron: "0 6 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [".github/workflows/profile-assets.yml"]
 
 permissions:
   contents: write
